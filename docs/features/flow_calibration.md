@@ -2,7 +2,7 @@
 
 ## Description
 
-A lot of different method exist to measure and calibrate the flow but none of them is really consistent: most of the time, the results are ambigous and open to interpretation and also always dependent on the slicer profile used. The main reason for this calibration macro is to get a filament and slicer agnostic way to calibrate the flow extrusion multiplier using simple measuring tools. The goal is to make it easy to set, share and use it.
+A lot of different method exist to measure and calibrate the flow but none of them is really consistent: most of the time, the results are ambiguous and open to interpretation and also always dependent on the slicer profile used. The main reason for this calibration macro is to get a filament and slicer agnostic way to calibrate the flow extrusion multiplier using simple measuring tools. The goal is to make it easy to set, share and use it.
 
 ![flow_calibration.png](./../images/flow_calibration.png)
 

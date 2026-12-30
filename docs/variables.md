@@ -162,11 +162,23 @@ Each material can have:
 
 | Variable | Default | Description |
 |----------|---------|-------------|
+| `variable_klippain_mmu_enabled` | `False` | **Required** — Enable Klippain MMU integration (must be True for any MMU features) |
 | `variable_mmu_force_homing_in_start_print` | `False` | Force homing during START_PRINT with MMU |
 | `variable_mmu_unload_on_cancel_print` | `False` | Unload filament on cancel print |
 | `variable_mmu_unload_on_end_print` | `True` | Unload filament on end print |
 | `variable_mmu_check_gates_on_start_print` | `False` | Check gates at start of print (recommended: True with TOOLS_USED in slicer) |
 | `variable_mmu_check_errors_on_start_print` | `False` | Early check of MMU errors during START_PRINT |
+
+### Happy Hare v4 MMU Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `variable_mmu_automap_strategy` | `"closest_color"` | TTG automap strategy: `none`, `filament_name`, `spool_id`, `material`, `closest_color`, `color` |
+| `variable_mmu_flowguard_enabled` | `True` | Enable FlowGuard clog/tangle detection |
+| `variable_mmu_espooler_enabled` | `False` | Enable eSpooler external spool handling |
+| `variable_mmu_nfc_enabled` | `False` | Enable NFC/RFID tag reading on gates |
+| `variable_mmu_servo_down_limit` | `10000` | Maintenance alert threshold for servo down operations |
+| `variable_mmu_cutter_blade_limit` | `5000` | Maintenance alert threshold for cutter blade operations |
 
 ## Filter Variables
 
@@ -217,8 +229,8 @@ Each material can have:
 | Variable | Default | Description |
 |----------|---------|-------------|
 | `variable_fix_heaters_temperature_settle` | `False` | Patch M190/M109 to avoid wait time on low thermal latency devices |
-| `variable_resonnance_test_point_xy` | `-1, -1` | Resonance test position (mm, -1,-1 = bed center at 50mm height) |
-| `variable_resonnance_test_z_clearance` | `50` | Z clearance for resonance testing (mm) |
+| `variable_resonance_test_point_xy` | `-1, -1` | Resonance test position (mm, -1,-1 = bed center at 50mm height) |
+| `variable_resonance_test_z_clearance` | `50` | Z clearance for resonance testing (mm) |
 
 ## START_PRINT and END_PRINT Actions
 
